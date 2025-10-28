@@ -1,0 +1,5 @@
+{
+  "name": "Deribit Options Greeks Trading Bot",
+  "description": "A web application to automate ETHUSDT perpetual trading on Deribit based on options greeks values like Gamma, Vega, and Skew. It includes panels for metrics, trading configuration, and live position monitoring.",
+  "requestFramePermissions": []
+}
